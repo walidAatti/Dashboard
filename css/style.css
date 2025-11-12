@@ -1528,6 +1528,11 @@ th,td {
         gap: 15px;
         margin-right: 15px;
     }
+    .activities .activity > div div:last-child{
+        margin-top: 10px;
+        text-align: unset;
+        font-size: 14px;
+    }
 }
 
 
