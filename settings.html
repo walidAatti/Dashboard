@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <!-- Framework CSS File -->
+    <link rel="stylesheet" href="css/framework.css">
+    <!-- Css style -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    
+    <!-- Font Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&display=swap" rel="stylesheet" />
+    
+</head>
+<body>
+    <div class="container flex bg-3e">
+
+        
+        <div class="sidebar bg-white p-20 ">
+            
+                    <h3 class="relative mt-0 txt-center ">Walid</h3>
+                <ul>
+                    <li >
+                        <a class=" flex align-center fs-14 text-black p-10 r-6" href="index.html">
+                            <i class="fa-regular fa-chart-bar"></i>
+                            <span >Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="active flex align-center fs-14 text-black p-10 r-6" href="settings.html">
+                            <i class="fa-solid fa-gear"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6" href="profile.html">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6" href="projects.html">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6"  href="courses.html">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6" href="friends.html">
+                            <i class="fa-regular fa-circle-user"></i>
+                            <span>Friends</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6"  href="files.html">
+                            <i class="fa-regular fa-file"></i>
+                            <span>Files</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="flex align-center fs-14 text-black p-10 r-6"  href="plans.html">
+                            <i class="fa-regular fa-credit-card"></i>
+                            <span>Plans</span>
+                        </a>
+                    </li>
+                </ul>
+            
+
+        </div>
+
+        <div class="content w-full">
+
+            <!-- Header section -->
+
+            <header class="between-flex p-15 bg-white">
+                    <div class="inp relative flex align-center">
+                        <span class="search-btn absolute">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+                        <input type="text" placeholder="Type a Keyword" class="keyword-input r-10 p-10 ">
+                    </div>
+
+                    <div class="icons flex align-center">
+                        <span class="notification relative">
+                            <i class="fa-regular fa-bell fa-lg"></i>
+                        </span>
+                        <img src="imgs/avatar.png" alt="user">
+                    </div>
+            </header>
+
+            <h1 class="title relative">Settings</h1>
+
+            <!-- Wrapper Grid -->
+            <div class="settings-wrapper">
+
+                <!-- Site Control -->
+                <div class="control">
+                    <div>
+                        <h2>Site Control</h2>
+                        <p>Control The Website If There Is Maintenance</p>
+                    </div>
+
+                    <form action="#" method="post">
+
+                        <div>
+                            <div>
+                            <p>Website Control</p>
+                            <label for="open" class="switch-label">
+                                Open/Close Website And Type The Reason
+                            </label>
+                            </div>
+
+                            <label for="check">
+                                <input type="checkbox" id="check" class="check" checked>
+                                <div class="toggle"></div>
+                            </label>
+                        </div>
+
+
+                        <textarea name="close-message" placeholder="Close message Content" rows="9"></textarea>
+                    </form>
+                </div>
+
+                <!-- Site Control -->
+                <div class="general-info">
+                    <div>
+                        <h2>General Info</h2>
+                        <p>General Information About Your Account</p>
+                    </div>
+
+                    <form action="#" method="post">
+                        <!-- First name -->
+                        <div>
+                            <label for="first-name">First Name</label>
+                            <input type="text" name="first-name" placeholder="First Name" required>
+                        </div>
+                        <!-- Last name -->
+                        <div>
+                            <label for="last-name">Last Name</label>
+                            <input type="text" name="last-name" placeholder="Last Name" required>
+                        </div>
+                        <!-- Email -->
+                        <div>
+                            <label for="email" class="email-label">Email</label>
+                            <div>
+                                <input type="email" name="email" placeholder="walid@dev.com" readonly>
+                                <input type="submit" value="Change">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Security Info -->
+                <div class="security-info">
+
+                    <div>
+                        <h2>Security Info</h2>
+                        <p>Security Information About Your Account</p>
+                    </div>
+
+                    <div class="linking">
+                        <!-- Password change -->
+                        <div>
+                            <div>
+                                <p>Password</p>
+                                <span>Last Change On 25/10/2021</span>
+                            </div>
+                            <input type="button" value="Change">
+                        </div>
+                        <!-- Two factor auth -->
+                        <div>
+                            <div>
+                                <p>Two-Factor Authentication</p>
+                                <span >Enable/Disable The Feature</span>
+                            </div>
+                            
+                            <label for="check2">
+                                <input type="checkbox" id="check2" class="check" checked>
+                                <div class="toggle"></div>
+                            </label>
+                        </div>
+                        <!-- devices -->
+                        <div>
+                            <div>
+                                <p>Devices</p>
+                                <span>Check The Login Devices List</span>
+                            </div>
+                            <a href="#">Devices</a>
+                        </div>
+
+
+                    </div>
+                    
+
+                
+                </div>
+
+                <!-- Site Control -->
+                <div class="site-control">
+                    <div>
+                        <h2>Social Info</h2>
+                        <p>Social Media Information</p>
+                    </div>
+
+                    <form action="#" method="post">
+                        
+                        <!-- twitter name -->
+                        <div>
+                            <i class="fa-brands fa-twitter center-flex c-grey"></i>
+                            <input type="text"  placeholder="Twitter Username" required>
+                        </div>
+                        <!-- facebook name -->
+                        <div>
+                            <i class="fa-brands fa-facebook-f center-flex c-grey"></i>
+                            <input type="text" placeholder="Facebook Username" required>
+                        </div>
+                        <!-- youtube name -->
+                        <div>
+                            <i class="fa-brands fa-youtube center-flex c-grey"></i>
+                            <input type="text"  placeholder="Youtube Username" required>
+                        </div>
+                        <!-- linkedin name -->
+                        <div>
+                            <i class="fa-brands fa-linkedin center-flex c-grey"></i>
+                            <input type="text"  placeholder="LinkedIn Username" required>
+                        </div>
+                        
+                    </form>
+                </div>
+
+                <!-- Widgets Control -->
+                <div class="widgets-control">
+                    <div>
+                        <h2>Widgets Control</h2>
+                        <p>Show/Hide Widgets</p>
+                    </div>
+
+                    <form action="#" method="post">
+                        <div class="widget-item">
+                        <input type="checkbox" id="quick-draft" name="quick-draft" checked>
+                        <label for="quick-draft">Quick Draft</label>
+                        </div>
+
+                        <div class="widget-item">
+                        <input type="checkbox" id="yearly-targets" name="yearly-targets" checked>
+                        <label for="yearly-targets">Yearly Targets</label>
+                        </div>
+
+                        <div class="widget-item">
+                        <input type="checkbox" id="tickets-statistics" name="tickets-statistics" >
+                        <label for="tickets-statistics">Tickets Statistics</label>
+                        </div>
+
+                        <div class="widget-item">
+                        <input type="checkbox" id="latest-news" name="latest-news" checked>
+                        <label for="latest-news">Latest News</label>
+                        </div>
+
+                        <div class="widget-item">
+                        <input type="checkbox" id="latest-tasks" name="latest-tasks" checked>
+                        <label for="latest-tasks">Latest Tasks</label>
+                        </div>
+
+                        <div class="widget-item">
+                        <input type="checkbox" id="top-search-items" name="top-search-items" checked>
+                        <label for="top-search-items">Top Search Items</label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Backup Manager -->
+                <div class="backup-manager">
+                    <div>
+                        <h2>Backup Manager</h2>
+                        <p>Control Backup Time And Location</p>
+                    </div>
+
+                    <form action="#" method="post">
+                        <div>
+                            <input type="radio" id="daily" name="backup-frequency" checked>
+                            <label for="daily">Daily</label>
+                        </div>
+
+                        <div>
+                        <input type="radio" id="weekly" name="backup-frequency">
+                        <label for="weekly">Weekly</label>
+                        </div>
+
+                        <div>
+                        <input type="radio" id="monthly" name="backup-frequency">
+                        <label for="monthly">Monthly</label>
+                        </div>
+                    </form>
+
+                    <div class="services">
+                        <input type="radio" id="server-one" name="server" checked>
+                        <label for="server-one" class="lab">
+                            <i class="fa-solid fa-server d-block mb-10"></i>
+                            Server One
+                        </label>
+
+                        <input type="radio" id="server-two" name="server">
+                        <label for="server-two" class="lab">
+                            <i class="fa-solid fa-server d-block mb-10"></i>
+                            Server Two
+                        </label>
+                        
+                        <input type="radio" id="server-three" name="server">
+                        <label for="server-three" class="lab">
+                            <i class="fa-solid fa-server d-block mb-10"></i>
+                            Server Three
+                        </label>
+                    </div>
+
+                    
+                </div>
+
+
+
+
+
+            </div>
+</body>
+</html>
